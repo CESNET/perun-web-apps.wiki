@@ -1,1 +1,1 @@
-Welcome to the perun-web-apps wiki!
+## How to deploy a [new version](https://github.com/CESNET/perun-web-apps/wiki/Versions)
