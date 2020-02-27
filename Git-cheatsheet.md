@@ -31,6 +31,7 @@ git push --delete origin _newBranch_
 
 ## Append changes to the commit(e.g. after changes required by a review)
 ```
+git add .
 git commit --amend
 git push -f origin _newBranch_
 ```
