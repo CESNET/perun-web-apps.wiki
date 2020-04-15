@@ -4,7 +4,7 @@
 ```
  git fetch upstream
  git checkout master  
- git merge --ff-only upstream master
+ git merge --ff-only upstream/master
  git checkout -b release3_2
 ```
 2. Run the npm scripts
