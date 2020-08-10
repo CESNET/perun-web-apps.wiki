@@ -1,0 +1,95 @@
+`"config"`: name of the configuration of the instance
+  `"api_url"`: url of the backend which will be used to call api eg.: "https://perun-dev.cesnet.cz/oauth/rpc",
+  "document_title": "Perun Web Gui",
+  "isDevel": false,
+
+  "oidc_client" : {
+    "oauth_authority": "https://login.cesnet.cz/oidc/",
+    "oauth_callback": "http://gui-dev.org/api-callback",
+    "oauth_client_id": "411471d9-5e3d-48bd-9717-25f1fa634d20",
+    "oauth_post_logout_redirect_uri": "",
+    "oauth_redirect_uri": "http://gui-dev.org/api-callback",
+    "oauth_silent_redirect_uri": "http://gui-dev.org/silent-refresh.html",
+    "oauth_load_user_info": false,
+    "oauth_scopes": "openid profile perun_api perun_admin",
+    "oauth_response_type": "id_token token"
+  },
+  "login_namespace_attributes": [
+    "urn:perun:user:attribute-def:def:login-namespace:einfra",
+    "urn:perun:user:attribute-def:def:login-namespace:einfra-services",
+    "urn:perun:user:attribute-def:def:login-namespace:cesnet",
+    "urn:perun:user:attribute-def:def:login-namespace:mu"
+  ],
+  "password_namespace_attributes": [
+    "urn:perun:user:attribute-def:def:login-namespace:einfra",
+    "urn:perun:user:attribute-def:def:login-namespace:einfra-services",
+    "urn:perun:user:attribute-def:def:login-namespace:egi-ui",
+    "urn:perun:user:attribute-def:def:login-namespace:sitola"
+  ],
+  "pwd_reset_base_url": "https://perun-dev.cesnet.cz/fed/pwd-reset/",
+  "skip_oidc": false,
+  "groupNameSecondaryRegex": "^[-a-zA-Z.0-9_ ]+$",
+  "groupNameErrorMessage": "Name cannot be empty and can contain only characters a-z, A-Z, numbers, spaces, dots, '_' and '-'",
+  "footer_perun_web_web": "https://perun-aai.org/",
+  "footer_perun_team_web": "https://perun-aai.org/team",
+  "footer_privacy_policy_web": "https://perun-aai.org/",
+  "footer_users_documentation_web": "https://perun-aai.org/documentation/users-documentation",
+  "footer_administrator_documentation": "https://perun-aai.org/documentation/admin-documentation",
+  "footer_github_releases": "https://github.com/CESNET/perun-web-apps/releases",
+  "footer_support_mail": "perun@cesnet.cz",
+  "footer_copyright": [
+    {
+      "name": "CESNET",
+      "webpage": "https://www.cesnet.cz/"
+    },
+    {
+      "name": "CERIT-SC",
+      "webpage": "https://www.cerit-sc.cz/"
+    }
+  ],
+  "log_out_enabled": true,
+  "logo_padding": "16px 8px",
+  "logo": svg image which will be shown on the top of the website on the left corner as a image title of the page
+  "theme": {
+    "content_bg_color": "",
+    "nav_bg_color": "#102027",
+    "nav_text_color": "#ffffff",
+    "nav_icon_color": "#ffffff",
+    "footer_bg_color": "#263238",
+    "footer_headers_text_color": "#ffffff",
+    "footer_links_text_color": "#e0e0e0",
+    "footer_copyright_text_color": "#9e9e9e",
+    "sidemenu_divider_color": "#263238",
+    "sidemenu_bg_color": "#263238",
+    "sidemenu_border_color": "#071e24",
+    "sidemenu_item_links_bg_color": "#1b2428",
+    "sidemenu_item_icon_color": "#ffffff",
+    "sidemenu_hover_color": "#566268",
+    "sidemenu_root_active_color": "#465258",
+    "sidemenu-link-hover": "#566268",
+    "sidemenu-link-active": "#465258",
+    "sidemenu_text_color":"#ffffff",
+    "sidemenu_vo_bg_color":"#283593",
+    "sidemenu_member_bg_color": "#ad1457",
+    "sidemenu_group_bg_color":"#33691e",
+    "sidemenu_facility_bg_color": "#d84315",
+    "sidemenu_resource_bg_color":"#6a1b9a",
+    "sidemenu_user_bg_color": "#00796b",
+    "sidemenu_service_bg_color": "#561335",
+    "sidemenu_item_links_text_color": "#ffffff",
+    "sidemenu_vo_text_color": "#ffffff",
+    "sidemenu_member_text_color":"#ffffff",
+    "sidemenu_group_text_color": "#ffffff",
+    "sidemenu_facility_text_color":"#ffffff",
+    "sidemenu_resource_text_color": "#ffffff",
+    "sidemenu_user_text_color":"#ffffff",
+    "sidemenu_service_text_color": "#ffffff",
+    "vo_color": "#283593",
+    "group_color": "#33691e",
+    "facility_color": "#d84315",
+    "resource_color": "#6a1b9a",
+    "user_color": "#00796b",
+    "member_color": "#ad1457",
+    "admin_color": "#c62828",
+    "service_color": "#561335"
+  }
