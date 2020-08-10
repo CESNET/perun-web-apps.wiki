@@ -1,4 +1,4 @@
-* `"config"`: name of the configuration of the instance
+* `"config"`: name of the instance used to identify this configuration file
 * `"api_url"`: url of the backend which will be used to call api eg.: "https://perun-dev.cesnet.cz/oauth/rpc",
 * `"document_title"`: Html Document Title(what will be shown on the tab of the browser eg.: "Perun Web Gui",
 * `"isDevel"`: boolean which meaning is if the instance is developer instance,
@@ -13,11 +13,11 @@
   *  `"oauth_scopes"`: "openid profile perun_api perun_admin",
   *  `"oauth_response_type"`: "id_token token"
 
-*   `"login_namespace_attributes"`: array that...
+*   `"login_namespace_attributes"`: an array of urns of login attributes on a given instance. These logins are shown in user tables.
 
-*   `"password_namespace_attributes"`: array that...
+*   `"password_namespace_attributes"`: an array of urns of login attributes, which can be changed on a given instance.
 *   `"pwd_reset_base_url"`: url where we are redidecting users for reset password
-*   `"skip_oidc"`: boolean for skipping oidc authorization,
+*   `"skip_oidc"`: boolean for skipping oidc authentication,
 *   `"groupNameSecondaryRegex"`: regex that set specification for group name eg.: "^[-a-zA-Z.0-9_ ]+$",
 *   `"groupNameErrorMessage"`: configurable error message which user gets if the group name did not fit "groupNameSecondaryRegex"
 *   `"footer_perun_web_web"`: footer information about perun web,
@@ -28,8 +28,8 @@
 *   `"footer_github_releases"`: link to the github releases, where developers write what is new in the new release,
 *   `"footer_support_mail"`: support mail,
 *   `"footer_copyright"`: link to the organization/s
-*   `"log_out_enabled"`: if log out is enabled,
+*   `"log_out_enabled"`: if log out is enabled. This allows users to use the logout button.
 ### Next informations are about styling of the new GUI
 *   `"logo_padding"`: padding of the logo,
-*   `"logo"`: svg image which will be shown on the top of the website on the left corner as a image title of the page
+*   `"logo"`: svg image which will be shown on the top of the website on the left corner as an image title of the page
 *   `"theme"`: setting colors of the admin gui
