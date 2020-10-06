@@ -9,7 +9,7 @@
 ```
 2. Run the npm scripts
 ```
-npm version minor
+npm version [major/minor/patch]
 ```
 3. Push the new branch to upstream
 ```
