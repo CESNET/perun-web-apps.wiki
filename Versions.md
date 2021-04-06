@@ -1,5 +1,9 @@
 ## New minor version
 
+
+0. Pre-check
+* check in `package.json` if the version is correct(=the version is the same as in production), if not you must upgrade it manually
+* run command `ng lint` on master branch
 1. Create new branch
 ```
  git fetch upstream
