@@ -16,9 +16,11 @@
   *  `"oauth_load_user_info"`: false,
   *  `"oauth_scopes"`: "openid profile perun_api perun_admin",
   *  `"oauth_response_type"`: "id_token token"
-  * `"filters"`: { //filters for proxy which defines which idp can user choose on proxy
-      `"soc_idp"`: "urn:cesnet:proxyidp:filter:eyJ2ZXIiOiIyIiwiYWxsb3dGZWVkcyI6eyJTb2NpYWxJZFBzIjp7fX19"
-    }
+  * `"filters"`:  filters for proxy which defines which idp can user choose on proxy
+    * `default`: property where we can specify default idpFilter - for this filter to apply there cant be any queryParameter "idpFilter"
+    * `"soc_idp"`: "urn:cesnet:proxyidp:filter:eyJ2ZXIiOiIyIiwiYWxsb3dGZWVkcyI6eyJTb2NpYWxJZFBzIjp7fX19"
+      
+    
 
 *   `"login_namespace_attributes"`: an array of urns of login attributes on a given instance. These logins are shown in user tables.
 *   `"password_namespace_attributes"`: an array of urns of login attributes, which can be changed on a given instance.
