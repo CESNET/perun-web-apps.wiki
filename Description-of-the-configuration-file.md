@@ -37,13 +37,11 @@
 *   `"logo"`: svg image which will be shown on the top of the website on the left corner as an image title of the page
 *   `"theme"`: setting colors of the admin gui
 ### Next properties can be defined **only in the instanceConfig.json**
-*   `"user_profile_url"`: url to user profile application
-* brandings
-> `"brandings": {
->     "gui-dev.org": {
->       //this property can contain any config property written above this. This is for setting different configuration + branding to different domains
->     },
->     "example-domain.aai.org": {
->       "footer_support_mail": "idm@mail.muni.cz"
->     }
->   }`
+* `brandings`: {  
+     "gui-dev.org": {      
+        //this property can contain any config property written above this. This is for setting different configuration + branding to different domains    
+     },   
+     "example-domain.aai.org": {     
+       "footer_support_mail": "idm@mail.muni.cz"    
+     }    
+   }   
