@@ -30,14 +30,7 @@
 *   `"skip_oidc"`: boolean for skipping oidc authentication,
 *   `"groupNameSecondaryRegex"`: regex that set specification for group name eg.: "^[-a-zA-Z.0-9_ ]+$",
 *   `"groupNameErrorMessage"`: configurable error message which user gets if the group name did not fit "groupNameSecondaryRegex"
-*   `"footer_perun_web_web"`: footer information about perun web,
-*   `"footer_perun_team_web"`: footer information about perun team,
-*   `"footer_privacy_policy_web"`: footer information about privacy policy of the organization,
-*   `"footer_users_documentation_web"`: footer information about perun documentation,
-*   `"footer_administrator_documentation"`: footer information about documentation for administrators,
-*   `"footer_github_releases"`: link to the github releases, where developers write what is new in the new release,
-*   `"footer_support_mail"`: support mail,
-*   `"footer_copyright"`: link to the organization/s
+*   `"footer"`: the footer of admin gui is fully configurable, the structure can be seen in defaulConfig.json
 *   `"log_out_enabled"`: if log out is enabled. This allows users to use the logout button.
 ### Next informations are about styling of the new GUI
 *   `"logo_padding"`: padding of the logo,
