@@ -16,9 +16,6 @@
   *  `"oauth_load_user_info"`: false,
   *  `"oauth_scopes"`: "openid profile perun_api perun_admin",
   *  `"oauth_response_type"`: "id_token token"
-  * `"filters"`:  filters for proxy which defines which idp can user choose on proxy
-    * `default`: property where we can specify default idpFilter - for this filter to apply there cant be any queryParameter "idpFilter"
-    * `"soc_idp"`: "urn:cesnet:proxyidp:filter:eyJ2ZXIiOiIyIiwiYWxsb3dGZWVkcyI6eyJTb2NpYWxJZFBzIjp7fX19"
       
     
 
@@ -36,12 +33,16 @@
 *   `"logo_padding"`: padding of the logo,
 *   `"logo"`: svg image which will be shown on the top of the website on the left corner as an image title of the page
 *   `"theme"`: setting colors of the admin gui
-### Next properties can be defined **only in the instanceConfig.json**
+### Next properties can and should be defined **only in the instanceConfig.json**
+* `"oidc_client"` : 
+  * `"filters"`:  filters for proxy which defines which idp can user choose on proxy
+    * `"default"`: property where we can specify default idpFilter - for this filter to apply there cant be any queryParameter "idpFilter"
+    * `"soc_idp"`: "urn:cesnet:proxyidp:filter:eyJ2ZXIiOiIyIiwiYWxsb3dGZWVkcyI6eyJTb2NpYWxJZFBzIjp7fX19"
 * `brandings`: {  
-     "gui-dev.org": {      
+  *  `"gui-dev.org"`: {      
         //this property can contain any config property written above this. This is for setting different configuration + branding to different domains    
      },   
-     "example-domain.aai.org": {     
+  *  `"example-domain.aai.org"`: {     
        "footer_support_mail": "idm@mail.muni.cz"    
      }    
    }   
