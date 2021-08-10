@@ -1,5 +1,6 @@
 * `"config"`: name of the instance used to identify this configuration file
 * `"api_url"`: url of the backend which will be used to call api eg.: "https://perun-dev.cesnet.cz/oauth/rpc",
+* `"isInstanceFaviconContained"`: boolean which tells gui if it should look for configurable favicon, the favicon must be named: "/assets/config/instanceFavicon.ico"
 * `"document_title"`: Html Document Title(what will be shown on the tab of the browser eg.: "Perun Web Gui",
 * `"supportedLanguages"`: array of languages that is supported(for setting application form, sending emails, setting of notification, ...), default is only "en", values that can be present in this array property: "en", "cs". When you want some new exotic language the gui team needs to be warned.
 * `"isDevel"`: boolean which meaning is if the instance is developer instance,
@@ -29,6 +30,7 @@
 *   `"groupNameErrorMessage"`: configurable error message which user gets if the group name did not fit "groupNameSecondaryRegex"
 *   `"footer"`: the footer of admin gui is fully configurable, the structure can be seen in defaulConfig.json
 *   `"log_out_enabled"`: if log out is enabled. This allows users to use the logout button.
+*   `"profile_label_en"`: the label that is shown in the "more applications" menu
 ### Next informations are about styling of the new GUI
 *   `"logo_padding"`: padding of the logo,
 *   `"logo"`: svg image which will be shown on the top of the website on the left corner as an image title of the page
